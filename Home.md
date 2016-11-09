@@ -21,3 +21,18 @@
 O sistema a ser desenvolvido é o Agendaê, um software que visa facilitar a gestão de recursos no ambiente universitário. Esse sistema se propoẽ a ser uma plataforma onde funcionários podem agendar a utilização de recursos de uma instituição de maneira totalmente organizada, registrada e monitorada pelos seus gestores. O Agendaê é uma solução para departamentos universitários que desejam otimizar a utilização de seus recursos.
 
 Ainda, o sistema conta com integração com o Consertaê, um sistema de manutenção preventiva feito também pensando em recursos no ambiente de uma instituição acadêmica. Em conjunto, esses dois sistemas objetivam garantir produtos sempre com boa qualidade e funcionando conforme suas especificações.
+
+***
+
+### Motivação
+
+O projeto Agendae é uma resposta ao projeto do curso de Engenharia de Software, da UFRJ, ministrado pelo professor Guilherme Horta Travassos, durante o segundo período de 2016.
+
+*** 
+
+### Equipe de desenvolvimento
+
+* [Caio Cesar](https://github.com/caiocrr)
+* [Lucas Lopes](https://github.com/lucaslrolim)
+* [Pedro Boueke](https://github.com/pboueke)
+* [Vinicius Alves](https://github.com/vinicius-alves)
