@@ -8,11 +8,11 @@
 
 ### Documentos
 
-* [Indicação do Planejamento das Releases](https://docs.google.com/a/poli.ufrj.br/spreadsheets/d/1htht7aoOB2WkyxW0K6qzBbkGjK1KaPd1-SCjwBcIbe8/edit?usp=sharing)
+* [Indicação do Planejamento das Releases](https://docs.google.com/spreadsheets/d/1vwbnbXJJ9K65Wcncv2X7P_HogY0nLAggP6Bc9S0vuoI/edit?usp=sharing)
 
-* [Documento de especificação de casos de uso](https://docs.google.com/a/poli.ufrj.br/document/d/1Yvz6nQ5Ur-CG32o9daWy2npcvGOch39TqL85Y1sOGpc/edit?usp=sharing)
+* [Documento de especificação de casos de uso](https://docs.google.com/document/d/16I1D933NclfwdZpluBdUC23mlDTkK1y6DIwOMlM9CvI/edit?usp=sharing)
 
-* [Documento de análise de requisitos](https://docs.google.com/a/poli.ufrj.br/document/d/1tRrZSrzc5DiSmW8W1yJY0I8H0Wzlt1lb-r6fKQ2wfR0/edit?usp=sharing)
+* [Documento de análise de requisitos](https://docs.google.com/document/d/1yEdCAtjp4RofQOBuiv73q-Ejcj72SXFxiqnxIv7TH0M/edit?usp=sharing)
 
 ***
 
