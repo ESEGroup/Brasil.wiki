@@ -16,6 +16,8 @@
 
 * [Mockup das telas do sistema](https://drive.google.com/file/d/0B3H39qo1SMWNX0ZyWjE0bno1dWc/view?usp=sharing)
 
+* [Documento de plano de testes ](https://docs.google.com/document/d/1o-WSIYb3m_Jy-5tFEp1Lo8eN8GYwOVkm_DlqVcRHDOg/edit?usp=sharing)
+
 ***
 
 ### Descrição do projeto
