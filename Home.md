@@ -8,7 +8,7 @@
 
 ### Apresentação
 
-[Slides](https://github.com/ESEGroup/Brasil/blob/master/apresentacao/ES%20-%20BRASIL%20-%202016.2%20-%20UFRJ.pdf)
+[Slides](https://github.com/ESEGroup/Brasil/blob/master/apresentacao/ES%20-%20BRASIL%20-%202016.2%20-%20UFRJ.pdf) / [Vídeo](https://youtu.be/W-2AU_dOOEU)
 
 ***
 
