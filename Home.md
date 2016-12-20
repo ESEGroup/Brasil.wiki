@@ -6,6 +6,12 @@
 
 ***
 
+### Apresentação
+
+[Slides](https://github.com/ESEGroup/Brasil/blob/master/apresentacao/ES%20-%20BRASIL%20-%202016.2%20-%20UFRJ.pdf)
+
+***
+
 ### Documentos
 
 * [Indicação do Planejamento das Releases](https://docs.google.com/spreadsheets/d/1vwbnbXJJ9K65Wcncv2X7P_HogY0nLAggP6Bc9S0vuoI/edit?usp=sharing)
